@@ -1,8 +1,8 @@
 import React from 'react';
 import './WhyUs.css';
 import Loading from '../../Shared/Loading';
-import Feature from '../Feature/Feature';
 import { useGetFeaturesQuery } from '../../../features/home/homeApi';
+import Feature from './Feature';
 
 const WhyUs = () => {
     const { data, isLoading, isSuccess, isError, error } = useGetFeaturesQuery();
@@ -27,7 +27,7 @@ const WhyUs = () => {
             </section>
 
             {/* -------------------------Main Section---------------------------- */}
-            <section className='lg:px-10 px-4 py-20 grid lg:grid-cols-2 gap-20'>
+            <section className='lg:px-10 px-4 py-20 grid lg:grid-cols-3 gap-10'>
                 {
                     content
                 }

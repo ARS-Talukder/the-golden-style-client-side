@@ -10,7 +10,6 @@ import Dashboard from './Components/Dashboard/Dashboard';
 import SignUp from './Components/Sign/SignUp';
 import Services from './Components/Services/Services';
 import RequireAuth from './Components/Sign/RequireAuth';
-import AppointmentForm from './Components/Appointment/AppointmentForm';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import MyProfile from './Components/Dashboard/MyProfile';
@@ -33,6 +32,7 @@ import AddService from './Components/Dashboard/AddService';
 import ResetPassword from './Components/Sign/ResetPassword';
 import NotFound from './Components/Shared/NotFound';
 import Payment from './Components/Dashboard/Payment/Payment';
+import AppointmentForm from './Components/Appointment/AppointmentForm/AppointmentForm.js';
 
 function App() {
   return (

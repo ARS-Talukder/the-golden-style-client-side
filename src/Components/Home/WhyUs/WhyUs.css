@@ -7,7 +7,6 @@
 .why-transparent-div {
     border-radius: 20px;
     padding: 35px;
-    height: 250px;
     color: rgb(233, 62, 5);
     background: rgba(121, 121, 121, 0.1);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
@@ -25,7 +24,7 @@
 .why-transparent-div-body {
     font-weight: bold;
     font-family: papyrus;
-    font-size: x-large;
+    /* font-size: x-large; */
     text-align: left;
 }
 
