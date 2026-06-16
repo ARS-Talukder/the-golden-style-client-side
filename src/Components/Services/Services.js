@@ -1,17 +1,25 @@
 import React from 'react';
 import BackgroundWithTopic from '../Shared/BackgroundWithTopic';
-import { useQuery } from 'react-query';
 import Loading from '../Shared/Loading';
 import Service from './Service';
 import ContactSection from '../Shared/ContactSection';
 import Footer from '../Shared/Footer';
+import { useGetServicesQuery } from '../../features/home/serviceApi';
 
 const Services = () => {
-    const { data: services, isLoading:serviceLoading } = useQuery('allServices', () => fetch('http://localhost:5000/services').then(res => res.json()));
-
-    if (serviceLoading) {
+    const { data, isLoading, isSuccess, isError, error } = useGetServicesQuery();
+    const services = data;
+    let content;
+    if (isLoading) {
         return <Loading></Loading>
     }
+    if (isError) {
+        return <p className='text-red-500 font-bold text-center'>{error.status}</p>
+    }
+    if (isSuccess) {
+        content = services.map(service => <Service key={service._id} service={service}></Service>)
+    }
+    
 
     return (
         <div>
@@ -25,7 +33,7 @@ const Services = () => {
             <section>
                 <div className='bg-gray-100'>
                     {
-                        services.map(service => <Service key={service._id} service={service}></Service>)
+                        content
                     }
                 </div>
             </section>

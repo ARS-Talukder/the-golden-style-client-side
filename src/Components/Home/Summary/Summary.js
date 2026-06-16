@@ -3,7 +3,7 @@ import Pulse from 'react-reveal/Pulse';
 import './Summary.css';
 
 const Summary = () => {
-    const summaries = [{ _id: 1, amount: 1230, name: "HAIRCUT" }, { _id: 2, amount: 980, name: "SHAVE CUT" }, { _id: 3, amount: 1067, name: "BEARDS TRIMS" }, { _id: 4, amount: 300, name: "SATISFIED CLIENTS" },]
+    const summaries = [{ _id: 1, amount: 740, name: "HAIRCUT" }, { _id: 2, amount: 669, name: "SHAVE CUT" }, { _id: 3, amount: 612, name: "BEARDS TRIMS" }, { _id: 4, amount: 250, name: "SATISFIED CLIENTS" },]
     return (
         <div className='hidden lg:block'>
             {/* --------------Top Section-------------- */}

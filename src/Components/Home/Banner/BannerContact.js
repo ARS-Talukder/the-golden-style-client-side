@@ -8,6 +8,7 @@ const BannerContact = () => {
         <div className='lg:w-4/5 md:w-full mb-4'>
             <Slide left>
                 <div className='w-full flex justify-between px-12 py-3 rounded-lg' style={{ "backgroundColor": "#0000007a" }}>
+                    {/* This div contains the location */}
                     <div className='flex items-center'>
                         <span className='text-blue-400 text-5xl mr-6'><AiFillHome></AiFillHome></span>
                         <div>
@@ -17,6 +18,8 @@ const BannerContact = () => {
                         </div>
 
                     </div>
+
+                    {/* This div contains the phone numbers */}
                     <div className='flex items-center'>
                         <span className='text-blue-400 text-5xl mr-6'><BsTelephoneFill></BsTelephoneFill></span>
                         <div>

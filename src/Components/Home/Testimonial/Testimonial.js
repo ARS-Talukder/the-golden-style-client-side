@@ -8,9 +8,10 @@ import Loading from '../../Shared/Loading';
 import { useGetReviewsQuery } from '../../../features/home/homeApi';
 
 const Testimonial = () => {
-    // const { data: reviews, isLoading: reviewLoading } = useQuery('allReviews', () => fetch('http://localhost:5000/reviews').then(res => res.json()));
     const { data, isLoading, isSuccess, isError, error } = useGetReviewsQuery();
     const reviews = data;
+
+    // console.log(reviews)
 
     const navigate = useNavigate();
 
@@ -27,7 +28,8 @@ const Testimonial = () => {
         return <p className='text-red-500 font-bold text-center'>{error.status}</p>
     }
     if (isSuccess) {
-        content = reviews.map(review =>
+        const shortedReviews = ([...reviews].reverse()).slice(0, 5)
+        content = shortedReviews.map(review =>
             <Carousel.Item key={review._id}>
                 <div className='w-3/4 mx-auto'>
                     <h4 className='customer-comment-header'>Customer Says</h4>
